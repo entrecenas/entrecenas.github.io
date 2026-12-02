@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#6a2030">
+  <title>Centro Cultural Entre Cenas · Pranchas do TCC</title>
+  <meta name="description" content="Pranchas do TCC de Ana Laura Caetano: Centro Cultural Entre Cenas. Arraste para navegar e use a pinça para dar zoom.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Centro Cultural Entre Cenas · Pranchas do TCC">
+  <meta property="og:description" content="TCC de Ana Laura Caetano · Universidade São Francisco, 2026. Pranchas completas com zoom.">
+  <meta property="og:image" content="https://henrique-tn.github.io/entre-cenas/og.jpg">
+  <meta property="og:url" content="https://henrique-tn.github.io/entre-cenas/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%236a2030'/%3E%3Cpath d='M9 10h14M9 16h10M9 22h14' stroke='%23f6f1f1' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stage" tabindex="0" role="img"
+          aria-label="Pranchas do projeto Centro Cultural Entre Cenas. Arraste para navegar, use a pinça ou os botões para dar zoom."></canvas>
+
+  <header class="title">
+    <h1>Centro Cultural <span>Entre Cenas</span></h1>
+    <p>Ana Laura Caetano · TCC 2026 · Universidade São Francisco</p>
+  </header>
+
+  <p class="hint" id="hint" aria-hidden="true">Arraste para navegar · pinça para zoom</p>
+  <p class="notice" id="notice" role="alert" hidden></p>
+
+  <div class="dock">
+    <div class="minimap" id="minimap" aria-hidden="true">
+      <div class="minimap-view" id="minimap-view"></div>
+    </div>
+
+    <nav class="tools" aria-label="Controles de visualização">
+      <button type="button" id="zoom-out" aria-label="Diminuir zoom" title="Diminuir zoom">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg>
+      </button>
+      <button type="button" id="zoom-in" aria-label="Aumentar zoom" title="Aumentar zoom">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg>
+      </button>
+      <button type="button" id="fit" aria-label="Ver as duas pranchas inteiras" title="Ver tudo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4"/></svg>
+      </button>
+      <a id="pdf" href="prancha-entre-cenas.pdf" download aria-label="Baixar as pranchas em PDF" title="Baixar PDF (26 MB)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M5 19h14"/></svg>
+        <span>PDF</span>
+      </a>
+    </nav>
+  </div>
+
+  <noscript>
+    <p class="notice">Ative o JavaScript para navegar pelas pranchas, ou
+      <a href="prancha-entre-cenas.pdf">baixe o PDF</a>.</p>
+  </noscript>
+
+  <script src="viewer.js" defer></script>
+</body>
+</html>
